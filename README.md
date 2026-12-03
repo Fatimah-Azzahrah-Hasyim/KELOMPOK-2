@@ -6,11 +6,6 @@
 
 ### TUGAS UJIAN AKHIR SEMESTER – STRUKTUR DATA
 
-![C++](https://img.shields.io/badge/Language-C%2B%2B-blue?logo=cplusplus&logoColor=white)
-![Kelompok](https://img.shields.io/badge/Kelompok-2-orange?style=for-the-badge)
-![Kasus](https://img.shields.io/badge/Kasus-2-success?style=for-the-badge)
-![GitHub](https://img.shields.io/badge/Version_Control-GitHub-black?logo=github)
-
 *Program konsol pengelolaan data obat apotek menggunakan Struct, Array, Selection Sort, Binary Search, dan Linear Queue.*
 
 </div>
