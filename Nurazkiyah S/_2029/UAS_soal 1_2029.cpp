@@ -3,7 +3,6 @@
 #include <string>
 using namespace std;
 
-// Struct Obat
 struct Obat {
     int kode;
     string nama;
@@ -11,7 +10,6 @@ struct Obat {
     int kedaluwarsa;
 };
 
-// Array berkapasitas 20 elemen
 Obat dataObat[20] = {
     {512, "Paracetamol 500mg", 120, 2027},
     {507, "Amoxicillin 500mg", 60, 2026},
@@ -25,7 +23,6 @@ Obat dataObat[20] = {
 
 int jumlahData = 8;
 
-// Fungsi menampilkan data
 void tampilkanData() {
     cout << "\n========== DATA OBAT APOTEK ==========\n";
 
