@@ -1,17 +1,17 @@
-# StrukturData-Kelompok4
+# StrukturData-Kelompok2
 
 <div align="center">
 
-# 🔧 Program Data Sparepart Bengkel
+# 💊 PROGRAM DATA OBAT APOTEK
 
-### Struktur Data - Ujian Akhir Semester
+### TUGAS UJIAN AKHIR SEMESTER – STRUKTUR DATA
 
 ![C++](https://img.shields.io/badge/Language-C%2B%2B-blue?logo=cplusplus&logoColor=white)
-![Kelompok](https://img.shields.io/badge/Kelompok-4-orange?style=for-the-badge)
-![Project](https://img.shields.io/badge/Project-UAS-success?style=for-the-badge)
+![Kelompok](https://img.shields.io/badge/Kelompok-2-orange?style=for-the-badge)
+![Kasus](https://img.shields.io/badge/Kasus-2-success?style=for-the-badge)
 ![GitHub](https://img.shields.io/badge/Version_Control-GitHub-black?logo=github)
 
-*Program konsol pengelolaan data sparepart bengkel menggunakan Struct, Array, Sorting, Searching, dan Linear Queue.*
+*Program konsol pengelolaan data obat apotek menggunakan Struct, Array, Selection Sort, Binary Search, dan Linear Queue.*
 
 </div>
 
@@ -19,11 +19,11 @@
 
 ## 📖 Tentang Proyek
 
-Program Data Sparepart Bengkel merupakan program berbasis bahasa C++ yang dibuat untuk memenuhi tugas **Ujian Akhir Semester (UAS) mata kuliah Struktur Data**.
+Program Data Obat Apotek merupakan program berbasis bahasa C++ yang dibuat untuk memenuhi tugas **Ujian Akhir Semester (UAS) mata kuliah Struktur Data**, yaitu **Kasus 2 – Data Obat Apotek**.
 
-Program ini digunakan untuk mengelola data sparepart pada bengkel dengan menerapkan beberapa konsep struktur data, yaitu **Struct, Array, Sorting, Searching, dan Queue**.
+Program ini dirancang untuk membantu pengelolaan data obat pada apotek dengan menerapkan beberapa konsep struktur data, yaitu **Struct, Array, Sorting, Searching, dan Queue**.
 
-Program menyediakan fitur untuk menampilkan data sparepart, menambahkan data baru, mengurutkan data berdasarkan kode, mencari data berdasarkan kode, serta mengelola antrean sparepart menggunakan Queue.
+Program menyediakan fitur untuk menampilkan data obat, menambahkan data obat baru, mengurutkan data berdasarkan kode menggunakan Selection Sort, mencari data menggunakan Binary Search, serta mengelola antrean obat menggunakan Linear Queue.
 
 ---
 
@@ -31,13 +31,33 @@ Program menyediakan fitur untuk menampilkan data sparepart, menambahkan data bar
 
 | Fitur | Keterangan |
 | :--- | :--- |
-| 📋 Tampil Data | Menampilkan seluruh data sparepart dalam bentuk tabel |
-| ➕ Tambah Data | Menambahkan data sparepart baru ke dalam array |
-| 🔃 Sorting | Mengurutkan data berdasarkan kode menggunakan **Bubble Sort** |
-| 🔍 Searching | Mencari data berdasarkan kode menggunakan **Binary Search** |
-| 📥 Enqueue | Menambahkan sparepart ke dalam antrean |
-| 📤 Dequeue | Menghapus data sparepart dari antrean |
-| 📄 Tampil Queue | Menampilkan seluruh data dalam antrean |
+| 📋 Tampilkan Data | Menampilkan seluruh data obat dalam bentuk tabel |
+| ➕ Tambah Data | Menambahkan data obat baru ke dalam array |
+| 🔃 Selection Sort | Mengurutkan data obat berdasarkan kode dari terkecil ke terbesar |
+| 🔍 Binary Search | Mencari data obat berdasarkan kode secara iteratif |
+| 📥 Enqueue | Menambahkan data obat ke dalam antrean |
+| 📤 Dequeue | Mengeluarkan data obat dari antrean |
+| 📄 Tampilkan Queue | Menampilkan seluruh isi antrean obat |
+| 🔙 Menu Utama | Menampilkan pilihan menu program secara berulang |
+
+---
+
+## 💊 Data Awal Obat
+
+Program menggunakan `struct Obat` dengan atribut kode, nama, stok, dan tahun kedaluwarsa.
+
+Array utama memiliki kapasitas maksimal 20 elemen dan diisi dengan 8 data awal sesuai ketentuan soal.
+
+| Kode | Nama Obat | Stok | Tahun Kedaluwarsa |
+| :---: | :--- | :---: | :---: |
+| 512 | Paracetamol 500mg | 120 | 2027 |
+| 507 | Amoxicillin 500mg | 60 | 2026 |
+| 515 | Vitamin C 1000mg | 200 | 2028 |
+| 503 | Antasida Doen | 45 | 2026 |
+| 510 | Ibuprofen 400mg | 80 | 2027 |
+| 501 | Cetirizine 10mg | 35 | 2027 |
+| 514 | Omeprazole 20mg | 50 | 2026 |
+| 506 | Loratadine 10mg | 40 | 2028 |
 
 ---
 
@@ -54,53 +74,139 @@ Program menyediakan fitur untuk menampilkan data sparepart, menambahkan data bar
 
 ## 📝 Pembagian Tugas
 
-| No | Nama | Soal / Fungsi yang Dikerjakan | File |
-| :---: | :--- | :--- | :--- |
-| 1 | **Nur Azkiyah Sabir** | **Soal 1:** Membuat `struct Sparepart`, array berkapasitas 20 dengan 8 data awal, `isiDataAwal()`, dan `tampilkanData()` | `data.h`, `data.cpp` |
-| 2 | **Fatimah Azzahrah** | **Soal 2 dan 3:** Membuat fungsi `tambahdata()` dan menu utama (`main()`) | `data.cpp`, `main.cpp` |
-| 3 | **Anugrah Al Qadri Mahmud** | **Soal 4:** Membuat `bubbleSortKode()`, `binarySearchKode()`, dan `menuSorting()` | `sorting.h`, `sorting.cpp` |
-| 4 | **Eka Adhelia Hasyim** | **Soal 5:** Membuat `enqueue()`, `dequeue()`, `tampilkanQueue()`, dan `menuQueue()` | `antrian.h`, `antrian.cpp` |
+| No | Nama | Soal / Fungsi yang Dikerjakan |
+| :---: | :--- | :--- |
+| 1 | **Nur Azkiyah Sabir** | **Soal 1:** Membuat `struct Obat`, array berkapasitas 20 dengan 8 data awal, serta fungsi `tampilkanData()` |
+| 2 | **Fatimah Azzahrah** | **Soal 2 dan 3:** Membuat fungsi `tambahdata()` dan menu utama (`main()`) |
+| 3 | **Anugrah Al Qadri Mahmud** | **Soal 4:** Membuat `selectionSortKode()`, `binarySearchKode()`, dan submenu sorting dan searching |
+| 4 | **Eka Adhelia Hasyim** | **Soal 5:** Membuat `enqueue()`, `dequeue()`, `tampilkanQueue()`, dan submenu queue |
+
+---
+
+## ⚙️ Ketentuan dan Konsep Struktur Data
+
+### 1. Struct dan Array
+- Menggunakan `struct Obat`.
+- Array utama menggunakan array statis satu dimensi.
+- Kapasitas maksimal array adalah 20 elemen.
+- Data awal yang digunakan sebanyak 8 data.
+
+### 2. Sorting
+- Menggunakan metode **Selection Sort**.
+- Pengurutan berdasarkan kode obat.
+- Data diurutkan dari kode terkecil ke terbesar.
+- Sorting dilakukan terhadap 8 data aktif.
+
+### 3. Searching
+- Menggunakan metode **Binary Search** secara iteratif.
+- Pencarian berdasarkan kode obat.
+- Pencarian hanya dapat dilakukan setelah data diurutkan.
+- Jika data belum diurutkan, program menampilkan pesan `Data belum diurutkan`.
+
+### 4. Linear Queue
+- Menggunakan array statis dengan kapasitas 3.
+- Menyimpan record `struct Obat`.
+- Nilai awal `front = 0` dan `rear = -1`.
+- Enqueue digunakan untuk memasukkan data ke antrean.
+- Dequeue digunakan untuk mengeluarkan data dari antrean.
+- Queue penuh ketika `rear = kapasitas - 1`.
+- Queue kosong ketika `front > rear`.
+- Data ditampilkan dari posisi front ke rear.
 
 ---
 
 ## 📁 Struktur File
 
-Struktur folder program Data Sparepart Bengkel adalah sebagai berikut:
+Struktur folder program Data Obat Apotek adalah sebagai berikut:
 
 ```text
-DataSparepart/
+StrukturData-Kelompok2/
 │
-├── data.h
-├── data.cpp
-├── sorting.h
-├── sorting.cpp
-├── antrian.h
-├── antrian.cpp
 ├── main.cpp
 ├── README.md
 │
 └── screenshot/
+    ├── tampil-data.png
+    ├── tambah-data.png
+    ├── selection-sort.png
+    ├── binary-search.png
+    └── queue.png
 ```
 
 ---
 
-## ⚙️ Cara Menjalankan Program
+## 🖥️ Tampilan Menu Program
+
+### Menu Utama
+
+```text
+===== MENU DATA OBAT APOTEK =====
+1. Tampilkan data
+2. Sorting dan Searching
+3. Queue
+4. Tambah Data
+0. Keluar
+Pilih menu:
+```
+
+### Submenu Sorting dan Searching
+
+```text
+--- SORTING DAN SEARCHING ---
+1. Urutkan data (Selection Sort)
+2. Cari data berdasarkan Kode (Binary Search)
+0. Kembali
+```
+
+### Submenu Queue
+
+```text
+--- QUEUE ---
+1. Enqueue (input Kode)
+2. Dequeue
+3. Tampilkan queue
+0. Kembali
+```
+
+---
+
+## 🧪 Pengujian Program
+
+Pengujian dilakukan berdasarkan skenario pengujian pada soal UAS Kasus 2 halaman 5.
+
+| No | Pengujian | Hasil yang Diharapkan |
+| :---: | :--- | :--- |
+| 1 | Menampilkan data | Menampilkan 8 data awal obat |
+| 2 | Mencari sebelum sorting | Muncul pesan `Data belum diurutkan` |
+| 3 | Melakukan Selection Sort | Delapan data terurut berdasarkan kode terkecil ke terbesar |
+| 4 | Mencari kode 510 | Data Ibuprofen 400mg ditemukan |
+| 5 | Mencari kode 509 | Muncul pesan `Kode obat tidak ditemukan` |
+| 6 | Enqueue kode 509 | Muncul pesan `Data tidak ditemukan` |
+| 7 | Enqueue kode 501, 514, dan 506 | Setiap data berhasil masuk ke queue |
+| 8 | Enqueue kode 510 | Muncul pesan `Queue penuh` |
+| 9 | Dequeue | Kode dan nama obat yang dikeluarkan ditampilkan |
+| 10 | Tampilkan queue | Menampilkan isi antrean obat |
+| 11 | Dequeue sebanyak 3 kali | Dua data berhasil dikeluarkan, kemudian muncul pesan `Queue kosong` |
+
+---
+
+## ▶️ Cara Menjalankan Program
 
 Pastikan compiler C++ seperti GCC atau MinGW sudah terpasang pada komputer.
 
-**1. Buka folder proyek**
+**Langkah 1. Membuka folder proyek**
 
 Buka folder proyek melalui terminal atau Visual Studio Code.
 
-**2. Kompilasi program**
+**Langkah 2. Melakukan kompilasi**
 
-Jalankan perintah berikut pada terminal:
+Apabila seluruh program berada dalam satu file `main.cpp`, jalankan perintah berikut:
 
 ```bash
-g++ main.cpp data.cpp sorting.cpp antrian.cpp -o program
+g++ main.cpp -o program
 ```
 
-**3. Jalankan program**
+**Langkah 3. Menjalankan program**
 
 Untuk Linux:
 
@@ -116,51 +222,43 @@ program.exe
 
 ---
 
-## 🧪 Pengujian Program
-
-Pengujian dilakukan untuk memastikan setiap fitur program dapat berjalan sesuai dengan instruksi soal.
-
-| No | Pengujian | Hasil yang Diharapkan |
-| :---: | :--- | :--- |
-| 1 | Menampilkan data sparepart | Menampilkan 8 data awal |
-| 2 | Menambahkan data | Data berhasil ditambahkan |
-| 3 | Mencari sebelum sorting | Muncul pesan "Data belum diurutkan" |
-| 4 | Melakukan Bubble Sort | Data terurut berdasarkan kode |
-| 5 | Mencari kode 305 | Data Busi Iridium ditemukan |
-| 6 | Mencari kode 320 | Muncul pesan "Kode sparepart tidak ditemukan" |
-| 7 | Enqueue kode 320 | Muncul pesan "Data tidak ditemukan" |
-| 8 | Enqueue kode 301, 315, dan 327 | Data berhasil masuk ke queue |
-| 9 | Enqueue kode 308 | Muncul pesan "Queue penuh" |
-| 10 | Dequeue saat antrean kosong | Muncul pesan "Queue kosong" |
-
----
-
 ## 💻 Teknologi yang Digunakan
 
 | Teknologi | Keterangan |
 | :--- | :--- |
 | Bahasa Pemrograman | C++ |
+| Konsep Struktur Data | Struct, Array, Sorting, Searching, dan Queue |
+| Algoritma Sorting | Selection Sort |
+| Algoritma Searching | Binary Search |
+| Jenis Queue | Linear Queue |
 | Compiler | GCC / MinGW |
 | Code Editor | Visual Studio Code |
-| Version Control | Git |
-| Repository | GitHub |
+| Version Control | Git dan GitHub |
+
+---
+
+## 📸 Dokumentasi Program
+
+Dokumentasi berupa screenshot hasil program dapat dilihat pada folder `screenshot/` di repository ini.
+
+Screenshot digunakan sebagai bukti bahwa fitur-fitur program telah dijalankan dan diuji sesuai dengan skenario pengujian.
 
 ---
 
 ## 🎯 Kesimpulan
 
-Melalui program Data Sparepart Bengkel ini, kelompok kami menerapkan konsep dasar Struktur Data menggunakan bahasa pemrograman C++. Program ini menggabungkan penggunaan Struct dan Array untuk mengelola data, Bubble Sort untuk pengurutan, Binary Search untuk pencarian, serta Linear Queue untuk pengelolaan antrean.
+Melalui program Data Obat Apotek ini, kelompok kami menerapkan berbagai konsep Struktur Data menggunakan bahasa pemrograman C++. Program ini menggunakan Struct dan Array untuk menyimpan serta mengelola data obat, Selection Sort untuk mengurutkan data berdasarkan kode, Binary Search untuk melakukan pencarian, serta Linear Queue untuk mengelola antrean obat.
 
-Program ini dibuat sebagai bentuk penerapan materi praktikum Struktur Data dalam menyelesaikan permasalahan sederhana pada pengelolaan data sparepart bengkel.
+Dengan adanya program ini, kami dapat memahami penerapan konsep Struktur Data dalam permasalahan sederhana di bidang pengelolaan apotek. Selain itu, pengerjaan proyek secara berkelompok melalui GitHub membantu kami memahami kerja sama tim, pembagian tugas, serta penggunaan version control dalam pengembangan program.
 
 ---
 
 <div align="center">
 
-**PROGRAM DATA SPAREPART BENGKEL**
+**PROGRAM DATA OBAT APOTEK**
 
-*Tugas Ujian Akhir Semester - Struktur Data*
+*Tugas Ujian Akhir Semester – Struktur Data*
 
-**Kelompok 4**
+**KASUS 2 | KELOMPOK 2**
 
 </div>
