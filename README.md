@@ -1,7 +1,5 @@
 # StrukturData-Kelompok2
 
-<div align="center">
-
 # 💊 PROGRAM DATA OBAT APOTEK
 
 ### TUGAS UJIAN AKHIR SEMESTER – STRUKTUR DATA
