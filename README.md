@@ -1,6 +1,6 @@
 # StrukturData-Kelompok2
 
-# 💊 PROGRAM DATA OBAT APOTEK
+# PROGRAM DATA OBAT APOTEK
 
 ### TUGAS UJIAN AKHIR SEMESTER – STRUKTUR DATA
 
@@ -10,7 +10,7 @@
 
 ---
 
-## 📖 Tentang Proyek
+## Tentang Proyek
 
 Program Data Obat Apotek merupakan program berbasis bahasa C++ yang dibuat untuk memenuhi tugas **Ujian Akhir Semester (UAS) mata kuliah Struktur Data**, yaitu **Kasus 2 – Data Obat Apotek**.
 
@@ -20,7 +20,7 @@ Program menyediakan fitur untuk menampilkan data obat, menambahkan data obat bar
 
 ---
 
-## 💊 Data Awal Obat
+## Data Awal Obat
 
 Program menggunakan `struct Obat` dengan atribut kode, nama, stok, dan tahun kedaluwarsa.
 
@@ -39,7 +39,7 @@ Array utama memiliki kapasitas maksimal 20 elemen dan diisi dengan 8 data awal s
 
 ---
 
-## 👥 Anggota Kelompok
+## Anggota Kelompok
 
 | No | Nama | NIM |
 | :---: | :--- | :---: |
@@ -50,7 +50,7 @@ Array utama memiliki kapasitas maksimal 20 elemen dan diisi dengan 8 data awal s
 
 ---
 
-## 📝 Pembagian Tugas
+## Pembagian Tugas
 
 | No | Nama | Soal / Fungsi yang Dikerjakan |
 | :---: | :--- | :--- |
