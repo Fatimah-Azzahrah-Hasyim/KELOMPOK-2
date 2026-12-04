@@ -50,3 +50,95 @@ void tampilkanData() {
     }
 }
 
+void tambahdata() {
+
+    if (jumlahData >= KAPASITAS) {
+        cout << "\nKapasitas array sudah penuh!\n";
+        return;
+    }
+
+    int kodeBaru;
+
+    cout << "\n========== TAMBAH DATA OBAT ==========\n";
+
+    cout << "Masukkan kode obat: ";
+    cin >> kodeBaru;
+
+    for (int i = 0; i < jumlahData; i++) {
+        if (dataObat[i].kode == kodeBaru) {
+            cout << "Kode obat sudah digunakan!\n";
+            return;
+        }
+    }
+
+    dataObat[jumlahData].kode = kodeBaru;
+
+    cin.ignore(numeric_limits<streamsize>::max(), '\n');
+
+    cout << "Masukkan nama obat: ";
+    getline(cin, dataObat[jumlahData].nama);
+
+    cout << "Masukkan stok obat: ";
+    cin >> dataObat[jumlahData].stok;
+
+    cout << "Masukkan tahun kedaluwarsa: ";
+    cin >> dataObat[jumlahData].kedaluwarsa;
+
+    jumlahData++;
+
+    sudahDiurutkan = false;
+
+    cout << "\nData obat berhasil ditambahkan!\n";
+}
+void selectionSortKode() {
+
+    for (int i = 0; i < jumlahData - 1; i++) {
+
+        int indeksTerkecil = i;
+
+        for (int j = i + 1; j < jumlahData; j++) {
+
+            if (dataObat[j].kode <
+                dataObat[indeksTerkecil].kode) {
+
+                indeksTerkecil = j;
+            }
+        }
+
+        Obat sementara = dataObat[i];
+
+        dataObat[i] = dataObat[indeksTerkecil];
+
+        dataObat[indeksTerkecil] = sementara;
+    }
+
+    sudahDiurutkan = true;
+
+    cout << "\nData berhasil diurutkan berdasarkan kode obat!\n";
+
+    tampilkanData();
+}
+int binarySearchKode(int kodeCari) {
+
+    int kiri = 0;
+    int kanan = jumlahData - 1;
+
+    while (kiri <= kanan) {
+
+        int tengah = (kiri + kanan) / 2;
+
+        if (dataObat[tengah].kode == kodeCari) {
+            return tengah;
+        }
+
+        else if (dataObat[tengah].kode < kodeCari) {
+            kiri = tengah + 1;
+        }
+
+        else {
+            kanan = tengah - 1;
+        }
+    }
+
+    return -1;
+}
