@@ -142,3 +142,81 @@ int binarySearchKode(int kodeCari) {
 
     return -1;
 }
+
+void submenuSortingSearching() {
+
+    int pilihan;
+    int kodeCari;
+
+    do {
+
+        cout << "\n--- SORTING DAN SEARCHING ---\n";
+        cout << "1. Urutkan data (Selection Sort)\n";
+        cout << "2. Cari data berdasarkan Kode (Binary Search)\n";
+        cout << "0. Kembali\n";
+
+        cout << "Pilih menu: ";
+        cin >> pilihan;
+
+        switch (pilihan) {
+
+            case 1:
+
+                selectionSortKode();
+
+                break;
+
+            case 2:
+
+                if (!sudahDiurutkan) {
+
+                    cout << "\nData belum diurutkan\n";
+
+                    break;
+                }
+
+                cout << "\nMasukkan kode obat yang dicari: ";
+                cin >> kodeCari;
+
+                {
+                    int hasil = binarySearchKode(kodeCari);
+
+                    if (hasil != -1) {
+
+                        cout << "\nDATA OBAT DITEMUKAN\n";
+
+                        cout << "BARIS 1 - Indeks Data : "
+                             << hasil << endl;
+
+                        cout << "BARIS 2 - Nama Obat   : "
+                             << dataObat[hasil].nama << endl;
+
+                        cout << "BARIS 3 - Stok        : "
+                             << dataObat[hasil].stok << endl;
+
+                        cout << "BARIS 4 - Tahun Exp   : "
+                             << dataObat[hasil].kedaluwarsa << endl;
+                    }
+
+                    else {
+
+                        cout << "\nKode obat tidak ditemukan\n";
+                    }
+                }
+
+                break;
+
+            case 0:
+
+                cout << "\nKembali ke menu utama...\n";
+
+                break;
+
+            default:
+
+                cout << "\nPilihan tidak valid!\n";
+        }
+
+    } while (pilihan != 0);
+}
+
